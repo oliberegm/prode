@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* ── Design Tokens ────────────────────────────────────────────── */
+:root {
+  --color-primary:   #6366f1;   /* indigo-500 */
+  --color-secondary: #8b5cf6;   /* violet-500 */
+  --color-accent:    #f59e0b;   /* amber-500  */
+  --color-bg:        #0f0f1a;
+  --color-surface:   #1a1a2e;
+  --color-border:    rgba(255,255,255,0.08);
+  --radius-card:     0.875rem;
+}
+
+/* ── Base ─────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--color-bg);
+  color: #e2e8f0;
+  min-height: 100dvh;
+}
+
+/* ── Scrollbar ────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-primary); border-radius: 99px; }
+
+/* ── Glassmorphism helper ─────────────────────────────────────── */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px) saturate(1.5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
